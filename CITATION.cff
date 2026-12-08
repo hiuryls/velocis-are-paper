@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it using the metadata below."
+title: "Agent Reliability Engineering in AI Agentics"
+authors:
+  - name: "Hiury L. S."
+license: CC-BY-4.0
+repository-code: "https://github.com/hiuryls/velocis-are-paper"
