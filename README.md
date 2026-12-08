@@ -51,3 +51,30 @@ If you reference this work in your research or engineering architecture, please 
   url          = {https://doi.org/10.5281/zenodo.24860313}
 }
 ```
+
+---
+
+## CITATION.cff
+
+```yaml
+cff-version: 1.2.0
+message: "If you use or reference this working paper, please cite the Zenodo DOI below."
+type: report
+title: "Agent Reliability Engineering (ARE) in AI Agentics - HIURY L.S."
+authors:
+  - family-names: "Silva"
+    given-names: "Hiury Lúcio"
+    orcid: "https://orcid.org/0009-0008-9101-792X"
+    affiliation: "Federal University of Goiás (UFG)"
+version: "1.0.0-phase1"
+date-released: 2026-12-05
+doi: "10.5281/zenodo.24860313"
+url: "https://doi.org/10.5281/zenodo.24860313"
+license: "CC-BY-4.0"
+keywords:
+  - "Agent Reliability Engineering"
+  - "AI Agentics"
+  - "Velocis Protocol"
+  - "Runtime Verification"
+  - "Deterministic Governance"
+```
