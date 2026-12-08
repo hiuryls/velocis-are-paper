@@ -24,10 +24,10 @@ This paper formalizes **Agent Reliability Engineering (ARE)** applied to agentic
 
 * **Shift-Left & Defect Metrics:** Retrospective *shift-left* ratio of **44:1** (44 corrective commits retained pre-merge versus 1 post-merge across 182 exclusively authored work packages, of which 120 introduced new features), with an escaped defect rate of **1/120 (~0.83%)** and **1/182 (~0.55%)** post-merge rework.
 * **Canonical Grounding (B22 Repo-RAG):** Aggregate context traffic reduction of **−93.72%** (15.93× factor; per-query median of 14.77×, $n = 76$).
-* **Deterministic Verification (B12):** Linear-time $\\mathcal{O}(|\\Delta|)$ existential citation and path verification at the repository boundary.
-* **AI FinOps ($n = 65$):** Session cost correlated nearly linearly with request volume ($r = 0.9542$; Spearman $\\rho = 0.9772$).
+* **Deterministic Verification (B12):** Linear-time $\mathcal{O}(|\Delta|)$ existential citation and path verification at the repository boundary.
+* **AI FinOps ($n = 65$):** Session cost correlated nearly linearly with request volume ($r = 0.9542$; Spearman $\rho = 0.9772$).
 
-Finally, we formalize a multi-arm controlled experimental design ($A_0\\text{–}A_5$) for causal validation in Phase 2.
+Finally, we formalize a multi-arm controlled experimental design ($A_0\text{–}A_5$) for causal validation in Phase 2.
 
 ---
 
